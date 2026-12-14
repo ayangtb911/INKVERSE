@@ -1,0 +1,23 @@
+INKVERSE — Windows quick start
+
+Do NOT overwrite the old gamescan project yet.
+Extract this ZIP to a NEW folder, e.g. Projects\inkverse-final.
+Open the extracted folder in VS Code (the folder with package.json).
+Open a PowerShell terminal there, then run:
+
+    npm.cmd install
+
+When installation finishes:
+
+    npm.cmd test
+    npm.cmd run dev
+
+Open the Local URL printed by Vite (usually http://localhost:5173).
+Try a sample map > Generate world > Play world > Autopilot.
+
+If the old prototype is still running on port 5173, stop its terminal with Ctrl+C first.
+Keep the new terminal running; the Network URL can be used on a phone on the same trusted Wi-Fi.
+
+Then configure MongoDB using README.md, run the API smoke test, and complete the CodeZero reviews in docs/CODEZERO.md. Do not share API keys or MongoDB credentials.
+
+This package contains source files only, not node_modules or secrets. npm installation requires internet. Full build and real database testing remain for your laptop.

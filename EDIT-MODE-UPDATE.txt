@@ -1,0 +1,9 @@
+INKVERSE – Edit mode update
+
+Extract into the existing inkverse-final project root AFTER installing the Replay Fix. Replace existing files. This patch replaces client/src/App.jsx, MapCanvas.jsx and styles.css only. No npm installation required. It preserves the replay update and local save behavior.
+
+World Studio starts in read-only mode. Edit world enables drawing tools and blocks touch scrolling on the map only. Done editing locks the map. Generating or loading a map, opening the library, entering or leaving gameplay, and switching to a scan diagnostic tab all exit edit mode. Undo is available after re-entering edit mode. Changes are in memory until saved or played (autosave).
+
+Manual verification on phone: scroll directly over locked map; confirm no walls or markers change. Tap Edit world, draw a wall and undo it. Tap Done editing and repeat the scroll. Switch to Grayscale and back; verify locked. Play and replay; check Library.
+
+Recognition slider help added. Scanner algorithm unchanged.

@@ -1,0 +1,31 @@
+INKVERSE — Replay and local autosave update
+
+Apply to the previously supplied inkverse-final project. Keep a backup first.
+Extract this ZIP into the project root (the folder with client, server, shared,
+and package.json). Allow replacement of matching files. Do NOT remove other files.
+No npm install or database change is needed.
+
+Files: client/src/App.jsx, Game.jsx, styles.css, localWorlds.js,
+and tests/localWorlds.test.js. All replacements are complete files.
+
+What changed:
+- Entering a valid game saves the map in the current browser's local library.
+- Replaying the identical map does not create duplicate saved entries.
+- Completion stops the game loop and renders a separate scrollable results page.
+- Play again restarts with the same map, start, finish and checkpoints.
+- Return to editor preserves the loaded map and scrolls back to it.
+- The capture panel offers Resume last saved world after a successful local save.
+- A local save error is reported; export JSON if saving fails.
+
+Local storage is specific to the device, browser and site address. The library
+keeps the latest 12 entries, as in the original. A map saved on a phone is not
+synchronized to a laptop. Achievements and run stats remain per-run in this update.
+Previously unsaved maps cannot be recovered from storage.
+
+Verification: 5 new storage unit tests and 21 existing engine tests passed;
+JS/JSX syntax and CSS top-level parsing passed. The full React application and
+mobile completion/replay must still be checked on your device.
+
+Manual regression: enter a map, reach the red finish, tap Play again, finish
+again, return to editor, refresh the browser, and load it from Library or
+Resume last saved world. Confirm start/goal and wall layout are retained.

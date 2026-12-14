@@ -1,0 +1,5 @@
+INKVERSE — Sound Effects Update
+Extract into your existing inkverse-final folder, replacing matching files.
+Requires the Replay Fix and Edit Mode Update (their App, Game and styling changes are preserved). No npm install is needed. Refresh the browser.
+Original synthesized sound effects use the browser's Web Audio API, no external audio or API keys. Use the SFX switch on the homepage or game header to mute/unmute. The setting persists locally. Browser sound may require tapping Generate world, Play world, or SFX first. If still silent, check media volume and browser site audio settings.
+Manual checks: generate world, collect yellow checkpoint, collide with wall, turn autopilot on/off, reach red finish, play again. Mute and reload to verify persistence. Check layout and audio on your phone. Tests: npm.cmd test from project root (32 tests including 6 sound tests). Automated tests mock Web Audio; actual audio playback remains a device test.
