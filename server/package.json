@@ -1,1 +1,1 @@
-{"name":"inkverse-server","private":true,"version":"1.0.0","type":"module","scripts":{"dev":"node --watch src/index.js","start":"node src/index.js"},"dependencies":{"dotenv":"^16.5.0","express":"^5.1.0","mongoose":"^9.13.4"}}
+{"name":"inkverse-server","private":true,"version":"1.0.0","type":"module","scripts":{"dev":"node --watch src/index.js","start":"node src/index.js"},"dependencies":{"dotenv":"^16.5.0","express":"^5.1.0","express-rate-limit":"^8.7.6","mongoose":"^9.13.4"}}
