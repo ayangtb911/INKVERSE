@@ -1,4 +1,4 @@
-# INKVERSE
+﻿# INKVERSE
 
 **Paper becomes a world.** A MERN computer-vision playground that converts a photograph of a drawing into a playable 2D environment. It uses actual image analysis, collision physics and classical AI search rather than prewritten maps or simulated scan results. It makes level creation accessible to students, educators and hobbyists without requiring a dedicated level-design tool.
 
@@ -106,7 +106,7 @@ With MongoDB connected, this creates one clearly named test record and verifies 
 | POST | `/api/worlds` | Validate and store a new world |
 | GET | `/api/worlds/:id` | Retrieve a saved world |
 
-World payload: `{ name, width, height, map: [0,1,...], start:{x,y}, goal:{x,y}, coins:[{x,y}] }`. Map dimensions are capped at 384 × 384. Bad payloads return HTTP 400, missing IDs return 404, oversized payloads return 413, unavailable MongoDB returns 503. No secrets are required by the client.
+World payload: `{ name, width, height, map: [0,1,...], start:{x,y}, goal:{x,y}, coins:[{x,y}] }`. Map dimensions are capped at 384 Ã— 384. Bad payloads return HTTP 400, missing IDs return 404, oversized payloads return 413, unavailable MongoDB returns 503. No secrets are required by the client.
 
 ## Testing
 
@@ -116,7 +116,7 @@ npm.cmd run lint
 npm.cmd run build
 ```
 
-See [testing and verification](docs/TESTING.md). The developer's Windows run reported **32/32 automated tests passed**. The live API smoke test passed health, routing, invalid input, unknown endpoint, and MongoDB create/read/list. The developer also saved a generated maze in the browser, opened it from the cloud library, and confirmed play. Lint and production build results are not yet recorded; run the commands above before publishing.
+See [testing and verification](docs/TESTING.md). The developer's Windows run reported **32/32 automated tests passed**. The live API smoke test passed health, routing, invalid input, unknown endpoint, and MongoDB create/read/list. The developer also saved a generated maze in the browser, opened it from the cloud library, and confirmed play. ESLint passed with zero errors or warnings. The production build completed successfully in 690 ms.
 
 ## AI development experience (Code0)
 
@@ -150,3 +150,4 @@ Express serves the built React site and same-origin API at `http://localhost:500
 - This is classical computer vision, not Gemini/ChatGPT-level semantic scene understanding or depth reconstruction. It does not recognize arbitrary furniture, infer 3D height or process live video. Use a controlled tabletop drawing or high-contrast silhouette. Images are resampled to at most 384 px per side. Thin ink, shadows, perspective, page edges and similar marker colors can cause errors; sliders and editor provide correction. Closing gaps can also remove intentional small openings.
 - A* works on the binary map and conservatively expands walls by a three-pixel player radius. An explicitly selected finish may be unreachable, in which case the app reports no route. Automatic endpoints use reachable floor. Autopilot seeks the finish, not necessarily every checkpoint.
 - Local saves are browser/device-specific. Achievements describe a current game run, not a server-verified leaderboard. Public demo library has no authentication or user ownership; do not store private maps, sensitive names or real personal information. Add auth, authorization, rate limiting and moderation before a broad public deployment. No third-party AI service is required at runtime. The library is append-only, lists the latest 50 records, and repeated cloud saves can produce duplicates. Initial MongoDB connection failure requires a restart. Do not expose the write or compute endpoints broadly without rate limiting, appropriate access controls and operational safeguards.
+

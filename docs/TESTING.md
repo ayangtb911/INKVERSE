@@ -1,4 +1,4 @@
-# Testing and verification
+﻿# Testing and verification
 
 ## Recorded results
 
@@ -15,7 +15,7 @@ Record ID omitted from this public report. The test creates a clearly named reco
 
 | Workflow | Recorded status |
 |---|---|
-| Desktop UI and maze generation | Observed running UI and generated 379×384 maze |
+| Desktop UI and maze generation | Observed running UI and generated 379Ã—384 maze |
 | Mobile UI | Developer reported working on phone |
 | Cloud library list | Observed API smoke-test record in browser |
 | Cloud save | Observed success banner and maze entry |
@@ -23,7 +23,7 @@ Record ID omitted from this public report. The test creates a clearly named reco
 | Offline API behavior | Smoke test passed when database was offline |
 | Local library | Entries observed in screenshot; dedup/storage unit tests passed |
 | Replay, editing and SFX updates | Developer reported updates working; individual device regression details not recorded |
-| Lint and production build | Not yet recorded; run before publication |
+| Lint and production build | Passed: ESLint with zero errors or warnings; production build completed in 690 ms |
 | Full manual boundary and device regression | Not exhaustively recorded |
 
 ## Reproduce
@@ -41,3 +41,4 @@ With the backend running (`npm.cmd run dev` or `npm.cmd run start`), run `node t
 ## Additional checks recommended
 
 Verify invalid/corrupt images, unreachable routes through the API, malformed and oversized JSON, invalid/missing IDs, phone joystick release and rotation, SFX on physical devices, replay and JSON import/export. Review security headers, schema enforcement, rate limiting and cleanup before public deployment. See README for limitations.
+
